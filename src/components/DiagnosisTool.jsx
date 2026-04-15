@@ -1,6 +1,6 @@
 import { useState, useRef } from 'react'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+const API_URL = 'https://conflicts-galaxy-titled-redhead.trycloudflare.com'
 const CLASSES  = ['AKIEC','BCC','BEN_OTH','BKL','DF','INF','MAL_OTH','MEL','NV','SCCKA','VASC']
 const CLASS_FULL = {
   AKIEC:'Actinic Keratosis / IEC', BCC:'Basal Cell Carcinoma',
